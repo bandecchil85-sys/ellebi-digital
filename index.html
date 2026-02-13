@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellebi Digital - Calendari Digitali Scaricabili</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Ellebi Digital</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#prodotti">Calendari</a></li>
+                <li><a href="#come-funziona">Come Funziona</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+            <button class="cart-btn" onclick="toggleCart()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Nuova Collezione 2026</span>
+            <h1>Calendari Digitali<br>Professionali</h1>
+            <p>Scarica template esclusivi per organizzare la tua vita e il tuo business. Design moderni, sempre aggiornati, subito pronti all'uso.</p>
+            <div class="hero-cta">
+                <a href="#prodotti" class="btn btn-primary">Scopri i Calendari</a>
+                <a href="#come-funziona" class="btn btn-secondary">Come Funziona</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Template</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Clienti Soddisfatti</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">5€</span>
+                    <span class="stat-label">Prezzo Medio</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="calendar-preview">
+                <div class="calendar-card">
+                    <div class="calendar-header">Gennaio 2026</div>
+                    <div class="calendar-grid">
+                        <div class="day-name">L</div><div class="day-name">M</div><div class="day-name">M</div><div class="day-name">G</div><div class="day-name">V</div><div class="day-name">S</div><div class="day-name">D</div>
+                        <div class="day"></div><div class="day"></div><div class="day"></div><div class="day"></div><div class="day"></div><div class="day"></div><div class="day active">1</div>
+                        <div class="day">2</div><div class="day">3</div><div class="day">4</div><div class="day event">5</div><div class="day">6</div><div class="day">7</div><div class="day">8</div>
+                        <div class="day">9</div><div class="day">10</div><div class="day">11</div><div class="day">12</div><div class="day">13</div><div class="day">14</div><div class="day">15</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="prodotti" class="products">
+        <div class="container">
+            <h2 class="section-title">I Nostri Calendari</h2>
+            <p class="section-subtitle">Template professionali in formato PDF, Excel e Notion</p>
+            
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">Tutti</button>
+                <button class="filter-btn" data-filter="planner">Planner Annuale</button>
+                <button class="filter-btn" data-filter="mensile">Mensile</button>
+                <button class="filter-btn" data-filter="settimanale">Settimanale</button>
+                <button class="filter-btn" data-filter="notion">Notion</button>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <section id="come-funziona" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Come Funziona</h2>
+            <p class="section-subtitle">Tre semplici passi per scaricare il tuo calendario</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="M21 21l-4.35-4.35"></path>
+                        </svg>
+                    </div>
+                    <h3>1. Scegli</h3>
+                    <p>Sfoglia il nostro catalogo e trova il calendario perfetto per le tue esigenze</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                            <line x1="1" y1="10" x2="23" y2="10"></line>
+                        </svg>
+                    </div>
+                    <h3>2. Acquista</h3>
+                    <p>Paga in modo sicuro con PayPal, carta di credito o bonifico</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                    <h3>3. Scarica</h3>
+                    <p>Download immediato via email. Inizia subito ad organizzarti!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Perché Scegliere Ellebi Digital</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Design Esclusivi</h3>
+                    <p>Ogni template è creato da designer professionisti con attenzione ai dettagli</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Download Immediato</h3>
+                    <p>Nessuna attesa. Acquista e scarica subito i tuoi file</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Aggiornamenti Gratuiti</h3>
+                    <p>Se aggiorniamo il design, lo ricevi gratuitamente</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <h3>Multi-dispositivo</h3>
+                    <p>Compatibile con tutti i dispositivi: PC, tablet, smartphone</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💼</div>
+                    <h3>Licenza Completa</h3>
+                    <p>Uso personale e commerciale incluso nel prezzo</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💬</div>
+                    <h3>Supporto Dedicato</h3>
+                    <p>Il nostro team è sempre disponibile per aiutarti</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Cosa Dicono i Nostri Clienti</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"I calendari di Ellebi mi hanno aiutato a triplicare la mia produttività. Consigliatissimo!"</p>
+                    <div class="author">
+                        <div class="avatar">M</div>
+                        <div>
+                            <strong>Marco R.</strong>
+                            <span>Imprenditore</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Design bellissimi e facili da usare. Il download è stato immediato."</p>
+                    <div class="author">
+                        <div class="avatar">S</div>
+                        <div>
+                            <strong>Sarah L.</strong>
+                            <span>Freelance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Perfetti per il mio team. Li uso per pianificare progetti e scadenze."</p>
+                    <div class="author">
+                        <div class="avatar">A</div>
+                        <div>
+                            <strong>Andrea B.</strong>
+                            <span>Project Manager</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatti" class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Non Perdere le Novità</h2>
+                <p>Iscriviti alla newsletter e ricevi uno sconto del 10% sul tuo primo acquisto!</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="La tua email" required>
+                    <button type="submit" class="btn btn-primary">Iscriviti</button>
+                </form>
+                <p class="newsletter-note">Promettiamo di non inviare spam. Puoi disiscriverti in qualsiasi momento.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Ellebi Digital</h3>
+                    <p>Calendari digitali professionali per organizzare la tua vita e il tuo business.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Link Rapidi</h4>
+                    <ul>
+                        <li><a href="#prodotti">Prodotti</a></li>
+                        <li><a href="#come-funziona">Come Funziona</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Resi e Rimborsi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Informazioni</h4>
+                    <ul>
+                        <li><a href="#">Chi Siamo</a></li>
+                        <li><a href="#">Contatti</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Termini e Condizioni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Seguici</h4>
+                    <div class="social-links">
+                        <a href="#" class="social">📘</a>
+                        <a href="#" class="social">📸</a>
+                        <a href="#" class="social">🐦</a>
+                        <a href="#" class="social">📺</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ellebi Digital. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Il Tuo Carrello</h3>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded dynamically -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Totale</span>
+                <span id="cart-total">€0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="checkout()">Procedi all'Acquisto</button>
+            <p class="cart-note">Pagamento sicuro con PayPal e carte</p>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal" id="product-modal">
+        <button class="close-modal" onclick="closeModal()">×</button>
+        <div class="modal-content" id="modal-content">
+            <!-- Product details will be loaded dynamically -->
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
