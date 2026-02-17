@@ -104,12 +104,9 @@ function checkout() {
         return;
     }
 
-    // Calculate total
+    // Calculate total and create PayPal.me URL
     const total = cart.reduce((sum, item) => sum + item.price, 0);
-    const totalCents = Math.round(total * 100);
-
-    // Create PayPal.me URL
-    const paypalUrl = `https://paypal.me/bandecchiluca/${totalCents}`;
+    const paypalUrl = `https://paypal.me/bandecchiluca/${total.toFixed(2)}`;
 
     // Show order summary and redirect
     const orderSummary = cart.map(item => `- ${item.name}: €${item.price.toFixed(2)}`).join('\n');

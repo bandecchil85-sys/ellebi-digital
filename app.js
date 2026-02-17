@@ -118,7 +118,7 @@ function buyNowPayPal(productId) {
     }
 
     const totalCents = Math.round(product.price * 100);
-    const paypalUrl = `https://paypal.me/bandecchiluca/${totalCents}`;
+    const paypalUrl = `https://paypal.me/bandecchiluca/${product.price.toFixed(2)}`;
 
     if (confirm(`Acquista "${product.name}" per €${product.price.toFixed(2)}?\n\nDopo il pagamento, invieremo il file a: ${email}`)) {
         window.open(paypalUrl, '_blank');
