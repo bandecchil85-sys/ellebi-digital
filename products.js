@@ -16,7 +16,9 @@ const products = [
             "Versione stampabile A4 e A5",
             "Link a video tutorial"
         ],
-        preview: "📅"
+        preview: "📅",
+        paypalLink: "https://paypal.me/bandecchiluca/PlannerAnnuale2026",
+        stripeLink: ""
     },
     {
         id: 2,
@@ -33,7 +35,9 @@ const products = [
             "Versioni colore e bianco/nero",
             "Compatible con tablet"
         ],
-        preview: "🗓️"
+        preview: "🗓️",
+        paypalLink: "https://paypal.me/bandecchiluca/CalendarioMinimal",
+        stripeLink: ""
     },
     {
         id: 3,
@@ -51,7 +55,9 @@ const products = [
             "Journal integrato",
             "Aggiornamenti inclusi"
         ],
-        preview: "✨"
+        preview: "✨",
+        paypalLink: "https://paypal.me/bandecchiluca/NotionDashboard",
+        stripeLink: ""
     },
     {
         id: 4,
@@ -68,12 +74,14 @@ const products = [
             "Spazi per gratitudine",
             "Compatible con app di annotazione"
         ],
-        preview: "📆"
+        preview: "📆",
+        paypalLink: "https://paypal.me/bandecchiluca/WeeklyPlannerPro",
+        stripeLink: ""
     },
     {
         id: 5,
         name: "Business Planner 2026",
-        description: "Progettato per imprenditori e freelancer. Gestione progetti, clienti e finanze in un unico tool.",
+        description: "Progettato per imprenditori e freelancers. Gestione progetti, clienti e finanze in un unico tool.",
         price: 19.90,
         emoji: "💼",
         category: "planner",
@@ -82,11 +90,13 @@ const products = [
             "Gestione progetti e deadline",
             "Tracciamento clienti",
             "Dashboard finanziaria",
-            "obiettivi di business",
+            "Obiettivi di business",
             "Template email e contratti",
             "Accesso area riservata"
         ],
-        preview: "💼"
+        preview: "💼",
+        paypalLink: "https://paypal.me/bandecchiluca/BusinessPlanner",
+        stripeLink: ""
     },
     {
         id: 6,
@@ -103,7 +113,9 @@ const products = [
             "Lista della spesa settimanale",
             "Note per emergenze"
         ],
-        preview: "👨‍👩‍👧‍👦"
+        preview: "👨‍👩‍👧‍👦",
+        paypalLink: "https://paypal.me/bandecchiluca/CalendarioFamiglia",
+        stripeLink: ""
     },
     {
         id: 7,
@@ -120,7 +132,9 @@ const products = [
             "Tracker voti e medie",
             "Sezione obiettivi accademici"
         ],
-        preview: "📚"
+        preview: "📚",
+        paypalLink: "https://paypal.me/bandecchiluca/StudentPlanner",
+        stripeLink: ""
     },
     {
         id: 8,
@@ -137,7 +151,9 @@ const products = [
             "Esercizi giornalieri",
             "Spazi per riflessioni"
         ],
-        preview: "🧘"
+        preview: "🧘",
+        paypalLink: "https://paypal.me/bandecchiluca/WellnessCalendar",
+        stripeLink: ""
     },
     {
         id: 9,
@@ -154,7 +170,9 @@ const products = [
             "Idee e brainstorm",
             "Analisi performance"
         ],
-        preview: "🎬"
+        preview: "🎬",
+        paypalLink: "https://paypal.me/bandecchiluca/ContentCreator",
+        stripeLink: ""
     },
     {
         id: 10,
@@ -171,7 +189,9 @@ const products = [
             "Obiettivi di risparmio",
             "Report mensile PDF"
         ],
-        preview: "💰"
+        preview: "💰",
+        paypalLink: "https://paypal.me/bandecchiluca/BudgetMensile",
+        stripeLink: ""
     },
     {
         id: 11,
@@ -188,7 +208,9 @@ const products = [
             "End of day review",
             "Gratitude journaling"
         ],
-        preview: "🎯"
+        preview: "🎯",
+        paypalLink: "https://paypal.me/bandecchiluca/DailyFocus",
+        stripeLink: ""
     },
     {
         id: 12,
@@ -205,7 +227,9 @@ const products = [
             "Obiettivi fitness",
             "Playlist workout"
         ],
-        preview: "💪"
+        preview: "💪",
+        paypalLink: "https://paypal.me/bandecchiluca/FitnessTracker",
+        stripeLink: ""
     }
 ];
 

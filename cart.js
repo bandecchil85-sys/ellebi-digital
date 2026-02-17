@@ -90,57 +90,52 @@ function toggleCart() {
     overlay.classList.toggle('active');
 }
 
-// Checkout function
+// Checkout function - PayPal integration
 function checkout() {
     if (cart.length === 0) {
         showToast('Il carrello è vuoto!');
         return;
     }
 
-    // Collect customer email
+    // Collect customer info
     const email = prompt('Inserisci la tua email per ricevere i download:');
     if (!email || !email.includes('@')) {
         showToast('Inserisci una email valida!');
         return;
     }
 
-    // Generate order summary
-    const orderSummary = cart.map(item => `- ${item.name}: €${item.price.toFixed(2)}`).join('\n');
+    // Calculate total
     const total = cart.reduce((sum, item) => sum + item.price, 0);
+    const totalCents = Math.round(total * 100);
+
+    // Create PayPal.me URL
+    const paypalUrl = `https://paypal.me/bandecchiluca/${totalCents}`;
+
+    // Show order summary and redirect
+    const orderSummary = cart.map(item => `- ${item.name}: €${item.price.toFixed(2)}`).join('\n');
 
     const message = `
 🎉 Ordine Ellebi Digital!
-
-Email: ${email}
-Data: ${new Date().toLocaleDateString('it-IT')}
 
 Prodotti:
 ${orderSummary}
 
 Totale: €${total.toFixed(2).replace('.', ',')}
 
-Grazie per il tuo acquisto! I file verranno inviati a breve.
+Verrai reindirizzato a PayPal per il pagamento.
+Dopo il pagamento, invieremo i file a: ${email}
     `.trim();
 
-    // Simulate checkout process
-    showToast('Elaborazione ordine...');
-
-    setTimeout(() => {
-        // Clear cart
+    if (confirm(message + '\n\nProcedere con il pagamento?')) {
+        // Clear cart and redirect
         cart = [];
         saveCart();
         updateCartUI();
         toggleCart();
 
-        // Show confirmation
-        alert(`✅ Ordine Completato!
-
-Grazie per il tuo acquisto!
-I tuoi calendari sono stati inviati a: ${email}
-
-Se non li ricevi entro 5 minuti, controlla la spam o contattaci.
-    `);
-    }, 1500);
+        // Redirect to PayPal
+        window.open(paypalUrl, '_blank');
+    }
 }
 
 // Export functions

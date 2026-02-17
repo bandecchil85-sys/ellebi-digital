@@ -90,15 +90,39 @@ function showProductModal(productId) {
 
         <div class="modal-footer">
             <span class="modal-price">€${product.price.toFixed(2).replace('.', ',')}</span>
-            <button class="btn btn-primary" onclick="addToCart(${product.id}); closeModal();">
-                Aggiungi al Carrello
-            </button>
+            <div style="display: flex; gap: 10px;">
+                <button class="btn btn-secondary" onclick="buyNowPayPal(${product.id}); closeModal();">
+                    Acquista Ora
+                </button>
+                <button class="btn btn-primary" onclick="addToCart(${product.id}); closeModal();">
+                    Aggiungi al Carrello
+                </button>
+            </div>
         </div>
     `;
 
     modal.classList.add('active');
     overlay.classList.add('active');
     document.body.style.overflow = 'hidden';
+}
+
+// Buy Now with PayPal (single product)
+function buyNowPayPal(productId) {
+    const product = products.find(p => p.id === productId);
+    if (!product) return;
+
+    const email = prompt('Inserisci la tua email per ricevere il download:');
+    if (!email || !email.includes('@')) {
+        showToast('Inserisci una email valida!');
+        return;
+    }
+
+    const totalCents = Math.round(product.price * 100);
+    const paypalUrl = `https://paypal.me/bandecchiluca/${totalCents}`;
+
+    if (confirm(`Acquista "${product.name}" per €${product.price.toFixed(2)}?\n\nDopo il pagamento, invieremo il file a: ${email}`)) {
+        window.open(paypalUrl, '_blank');
+    }
 }
 
 // Close modal
